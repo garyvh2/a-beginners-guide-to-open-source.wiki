@@ -7,5 +7,6 @@ This is a beginners guide to open source, my objective is to include any detail 
 - The benefits of Open Source contributing.
 - Companies / Technologies that support Open Source initiatives.
 - Projects looking for contributors.
+- Articles & Phrases that can motivate you to start working in Open Source. 
 
 This project initiative started on 17th February of 2019, as a research in such topics.
