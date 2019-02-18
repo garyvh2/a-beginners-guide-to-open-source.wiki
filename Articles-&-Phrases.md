@@ -1,0 +1,10 @@
+# Articles
+This is a list of articles that I've found interesting, if you want to learn about the experience of other people in Open Source.
+
+- [I made my first open source contribution within 200 days (and how you can too)
+](https://medium.freecodecamp.org/i-made-my-first-open-source-contribution-within-200-days-and-how-you-can-too-4d5bdbd63fad)
+
+# Phrases
+A little list of Phrases that remember me about the importance of Open Source contributing.
+
+- **_"It may seem scary at first and parts of it definitely were. That means you’re heading in the right direction. You’re stepping out of your comfort zone and into uncharted territory. This is where the real learning happens. This is where you’ll be challenged in ways you couldn’t have imagined."_**
