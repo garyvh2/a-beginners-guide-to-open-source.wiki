@@ -9,3 +9,4 @@ This list includes some apps used to share available Open Source projects.
 | Tool name | Description |
 | --------- | ----------- |
 | [**codetriage**](https://www.codetriage.com/) | Help out your favorite open source projects and become a better developer while doing it. |
+| [**Bountysource**](https://www.bountysource.com/) | Bountysource is the funding platform for open-source software. Users can improve the open-source projects they love by creating/collecting bounties and pledging to fundraisers. |
