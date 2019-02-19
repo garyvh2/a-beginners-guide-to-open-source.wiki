@@ -7,5 +7,6 @@ This is a list of articles that I've found interesting, if you want to learn abo
 # Phrases
 A little list of Phrases that remember me about the importance of Open Source contributing.
 
+- **_"I was also thrilled about giving back to the community I’m taking so much from. I’m standing on the shoulder of giants when I’m doing my work. I wanted to give back as much as I could."_**
 - **_"It may seem scary at first and parts of it definitely were. That means you’re heading in the right direction. You’re stepping out of your comfort zone and into uncharted territory. This is where the real learning happens. This is where you’ll be challenged in ways you couldn’t have imagined."_**
 - **_"The best way to level up your programming skills it's to code more. The second best thing is to read others’ code."_**
