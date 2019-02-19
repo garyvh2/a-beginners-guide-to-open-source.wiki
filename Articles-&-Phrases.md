@@ -3,6 +3,7 @@ This is a list of articles that I've found interesting, if you want to learn abo
 
 - [I made my first open source contribution within 200 days (and how you can too)
 ](https://medium.freecodecamp.org/i-made-my-first-open-source-contribution-within-200-days-and-how-you-can-too-4d5bdbd63fad)
+- [How to make your first open source contribution in just 5 minutes](https://medium.freecodecamp.org/how-to-make-your-first-open-source-contribution-in-just-5-minutes-aaad1fc59c9a)
 
 # Phrases
 A little list of Phrases that remember me about the importance of Open Source contributing.
